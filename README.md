@@ -52,8 +52,8 @@ About me:
 ### Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#96](https://github.com/cocodesbois/ranma-dress-up/pull/96) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
-2. ℹ️ Assigned PR [#96](https://github.com/cocodesbois/ranma-dress-up/pull/96) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
-3. ℹ️ Labeled PR [#96](https://github.com/cocodesbois/ranma-dress-up/pull/96) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
-4. 💪 Opened PR [#96](https://github.com/cocodesbois/ranma-dress-up/pull/96) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+1. ℹ️ Assigned PR [#99](https://github.com/cocodesbois/ranma-dress-up/pull/99) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+2. ℹ️ Labeled PR [#99](https://github.com/cocodesbois/ranma-dress-up/pull/99) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+3. 💪 Opened PR [#99](https://github.com/cocodesbois/ranma-dress-up/pull/99) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+4. 🎉 Merged PR [#97](https://github.com/cocodesbois/ranma-dress-up/pull/97) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
 <!--END_SECTION:activity-->
