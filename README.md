@@ -52,8 +52,8 @@ About me:
 ### Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/aboudard/jean-claude-mcp/pull/2) in [aboudard/jean-claude-mcp](https://github.com/aboudard/jean-claude-mcp)
-2. ℹ️ Labeled PR [#2](https://github.com/aboudard/jean-claude-mcp/pull/2) in [aboudard/jean-claude-mcp](https://github.com/aboudard/jean-claude-mcp)
-3. ℹ️ Assigned PR [#2](https://github.com/aboudard/jean-claude-mcp/pull/2) in [aboudard/jean-claude-mcp](https://github.com/aboudard/jean-claude-mcp)
-4. 💪 Opened PR [#2](https://github.com/aboudard/jean-claude-mcp/pull/2) in [aboudard/jean-claude-mcp](https://github.com/aboudard/jean-claude-mcp)
+1. ℹ️ Assigned PR [#127](https://github.com/cocodesbois/ranma-dress-up/pull/127) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+2. ℹ️ Labeled PR [#127](https://github.com/cocodesbois/ranma-dress-up/pull/127) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+3. 💪 Opened PR [#127](https://github.com/cocodesbois/ranma-dress-up/pull/127) in [cocodesbois/ranma-dress-up](https://github.com/cocodesbois/ranma-dress-up)
+4. 🎉 Merged PR [#2](https://github.com/aboudard/jean-claude-mcp/pull/2) in [aboudard/jean-claude-mcp](https://github.com/aboudard/jean-claude-mcp)
 <!--END_SECTION:activity-->
