@@ -52,8 +52,8 @@ About me:
 ### Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/cocodesbois/girls-dress-up/pull/2) in [cocodesbois/girls-dress-up](https://github.com/cocodesbois/girls-dress-up)
-2. ℹ️ Assigned PR [#2](https://github.com/cocodesbois/girls-dress-up/pull/2) in [cocodesbois/girls-dress-up](https://github.com/cocodesbois/girls-dress-up)
-3. ℹ️ Labeled PR [#2](https://github.com/cocodesbois/girls-dress-up/pull/2) in [cocodesbois/girls-dress-up](https://github.com/cocodesbois/girls-dress-up)
-4. 💪 Opened PR [#2](https://github.com/cocodesbois/girls-dress-up/pull/2) in [cocodesbois/girls-dress-up](https://github.com/cocodesbois/girls-dress-up)
+1. 🎉 Merged PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
+2. ℹ️ Assigned PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
+3. ℹ️ Labeled PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
+4. 💪 Opened PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
 <!--END_SECTION:activity-->
