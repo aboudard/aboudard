@@ -52,8 +52,8 @@ About me:
 ### Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](https://github.com/aboudard/primeui-workspace/pull/3) in [aboudard/primeui-workspace](https://github.com/aboudard/primeui-workspace)
-2. 🎉 Merged PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
-3. ℹ️ Assigned PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
-4. ℹ️ Labeled PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
+1. 🎉 Merged PR [#3](https://github.com/aboudard/primeui-workspace/pull/3) in [aboudard/primeui-workspace](https://github.com/aboudard/primeui-workspace)
+2. 💪 Opened PR [#3](https://github.com/aboudard/primeui-workspace/pull/3) in [aboudard/primeui-workspace](https://github.com/aboudard/primeui-workspace)
+3. 🎉 Merged PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
+4. ℹ️ Assigned PR [#1](https://github.com/cocodesbois/arhina-dress-up/pull/1) in [cocodesbois/arhina-dress-up](https://github.com/cocodesbois/arhina-dress-up)
 <!--END_SECTION:activity-->
